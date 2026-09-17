@@ -1,0 +1,26 @@
+# Data (rebuilt via scripts)
+/data/
+*.duckdb
+*.parquet
+!web/public/data/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Node
+web/node_modules/
+web/.next/
+web/out/
+
+# Planning docs
+docs/
+thoughts/
+
+# OS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
